@@ -87,5 +87,50 @@
     "mod": 1842368,
     "datapack": 1842366,
     "already_on_curseforge": "all"
+  },
+  "alexs-dragon-drops": {
+    "mod": 1842414,
+    "datapack": 1842413,
+    "already_on_curseforge": "all"
+  },
+  "alexs-husks-drop-sand": {
+    "mod": 1842420,
+    "datapack": 1842419,
+    "already_on_curseforge": "all"
+  },
+  "alexs-silk-touch-budding-amethyst": {
+    "mod": 1842422,
+    "datapack": 1842421,
+    "already_on_curseforge": "all"
+  },
+  "alexs-classic-fishing-loot": {
+    "mod": 1842424,
+    "datapack": 1842423,
+    "already_on_curseforge": "all"
+  },
+  "alexs-bat-membranes": {
+    "mod": 1842426,
+    "datapack": 1842425,
+    "already_on_curseforge": "all"
+  },
+  "alexs-anti-enderman-grief": {
+    "mod": 1842428,
+    "datapack": 1842427,
+    "already_on_curseforge": "all"
+  },
+  "alexs-anti-ghast-grief": {
+    "mod": 1842430,
+    "datapack": 1842429,
+    "already_on_curseforge": "all"
+  },
+  "alexs-unlock-all-recipes": {
+    "mod": 1842432,
+    "datapack": 1842431,
+    "already_on_curseforge": "all"
+  },
+  "alexs-more-effective-tools": {
+    "mod": 1842434,
+    "datapack": 1842433,
+    "already_on_curseforge": "all"
   }
 }
