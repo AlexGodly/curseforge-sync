@@ -22,7 +22,7 @@ def main():
         key = e.get("key", e["file"])
         if key in done:
             continue
-        game = [cfv[("mc", g)] for g in e["game"] if ("mc", g) in cfv]
+        game = [cfv[("mc", g)] for g in e.get("game", []) if ("mc", g) in cfv]
         loaders = e.get("loaders", [])
         if loaders:
             game += [cfv[("loader", MOD_LOADERS[l])] for l in loaders if ("loader", MOD_LOADERS[l]) in cfv]
