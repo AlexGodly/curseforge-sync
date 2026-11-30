@@ -1,35 +1,553 @@
 [
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.0+fabric-1.20.1.jar",
-  "project": 1793083,
-  "name": "Point Blank: Loot 2.1.0 - Fabric/Quilt 1.20.1",
+  "file": "uploads/smooch/smooch-1.0.1+neoforge-26.3.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - NeoForge 26.3",
   "game": [
-   "1.20.1"
+   "26.3"
   ],
   "loaders": [
-   "fabric",
-   "quilt"
+   "neoforge"
   ],
-  "changelog": "**Loot in modded structures.** Chests from other mods' structures (Apotheosis, YUNG's, When Dungeons Arise and more) now get Point Blank loot too, on by default. The loot tier comes from the structure's name (boss and treasure chests get the best loot).\n\nNew settings (settings screen or /pbloot modded): turn it on or off, change the chance, exclude a mod or structure, change a structure's tier, and check which tier a chest gets. /pbloot reset puts every setting back to default."
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.0+fabric-1.21.1.jar",
-  "project": 1793083,
-  "name": "Point Blank: Loot 2.1.0 - Fabric/Quilt 1.21.1",
+  "file": "uploads/smooch/smooch-1.0.1+neoforge-26.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - NeoForge 26.2",
+  "game": [
+   "26.2"
+  ],
+  "loaders": [
+   "neoforge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+neoforge-26.1.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - NeoForge 26.1 to 26.1.2",
+  "game": [
+   "26.1",
+   "26.1.1",
+   "26.1.2"
+  ],
+  "loaders": [
+   "neoforge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+neoforge-1.21.8.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - NeoForge 1.21.6 to 1.21.8",
+  "game": [
+   "1.21.6",
+   "1.21.7",
+   "1.21.8"
+  ],
+  "loaders": [
+   "neoforge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+neoforge-1.21.5.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - NeoForge 1.21.5",
+  "game": [
+   "1.21.5"
+  ],
+  "loaders": [
+   "neoforge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+neoforge-1.21.4.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - NeoForge 1.21.4",
+  "game": [
+   "1.21.4"
+  ],
+  "loaders": [
+   "neoforge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+neoforge-1.21.3.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - NeoForge 1.21.2 to 1.21.3",
+  "game": [
+   "1.21.2",
+   "1.21.3"
+  ],
+  "loaders": [
+   "neoforge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+neoforge-1.21.11.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - NeoForge 1.21.11",
+  "game": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "neoforge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+neoforge-1.21.10.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - NeoForge 1.21.9 to 1.21.10",
+  "game": [
+   "1.21.9",
+   "1.21.10"
+  ],
+  "loaders": [
+   "neoforge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+neoforge-1.21.1.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - NeoForge 1.21 to 1.21.1",
   "game": [
    "1.21",
    "1.21.1"
   ],
   "loaders": [
+   "neoforge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+neoforge-1.20.6.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - NeoForge 1.20.5 to 1.20.6",
+  "game": [
+   "1.20.5",
+   "1.20.6"
+  ],
+  "loaders": [
+   "neoforge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+neoforge-1.20.4.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - NeoForge 1.20.3 to 1.20.4",
+  "game": [
+   "1.20.3",
+   "1.20.4"
+  ],
+  "loaders": [
+   "neoforge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+neoforge-1.20.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - NeoForge 1.20.2",
+  "game": [
+   "1.20.2"
+  ],
+  "loaders": [
+   "neoforge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-26.3.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 26.3",
+  "game": [
+   "26.3"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-26.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 26.2",
+  "game": [
+   "26.2"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-26.1.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 26.1 to 26.1.2",
+  "game": [
+   "26.1",
+   "26.1.1",
+   "26.1.2"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.21.8.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.21.6 to 1.21.8",
+  "game": [
+   "1.21.6",
+   "1.21.7",
+   "1.21.8"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.21.5.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.21.5",
+  "game": [
+   "1.21.5"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.21.4.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.21.4",
+  "game": [
+   "1.21.4"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.21.3.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.21.2 to 1.21.3",
+  "game": [
+   "1.21.2",
+   "1.21.3"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.21.11.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.21.11",
+  "game": [
+   "1.21.11"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.21.10.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.21.9 to 1.21.10",
+  "game": [
+   "1.21.9",
+   "1.21.10"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.21.1.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.21 to 1.21.1",
+  "game": [
+   "1.21",
+   "1.21.1"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.20.6.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.20.5 to 1.20.6",
+  "game": [
+   "1.20.5",
+   "1.20.6"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.20.4.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.20.3 to 1.20.4",
+  "game": [
+   "1.20.3",
+   "1.20.4"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.20.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.20.2",
+  "game": [
+   "1.20.2"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.20.1.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.20.1",
+  "game": [
+   "1.20.1"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.19.4.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.19.3 to 1.19.4",
+  "game": [
+   "1.19.3",
+   "1.19.4"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.19.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.19 to 1.19.2",
+  "game": [
+   "1.19",
+   "1.19.1",
+   "1.19.2"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.18.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.18 to 1.18.2",
+  "game": [
+   "1.18",
+   "1.18.1",
+   "1.18.2"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.17.1.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.17 to 1.17.1",
+  "game": [
+   "1.17",
+   "1.17.1"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.16.5.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.16.2 to 1.16.5",
+  "game": [
+   "1.16.2",
+   "1.16.3",
+   "1.16.4",
+   "1.16.5"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.16.1.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.16.1",
+  "game": [
+   "1.16.1"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.15.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.15 to 1.15.2",
+  "game": [
+   "1.15",
+   "1.15.1",
+   "1.15.2"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.14.4.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.14.4",
+  "game": [
+   "1.14.4"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+forge-1.12.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Forge 1.12.2",
+  "game": [
+   "1.12.2"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+fabric-26.3.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 26.3",
+  "game": [
+   "26.3"
+  ],
+  "loaders": [
    "fabric",
    "quilt"
   ],
-  "changelog": "**Loot in modded structures.** Chests from other mods' structures (Apotheosis, YUNG's, When Dungeons Arise and more) now get Point Blank loot too, on by default. The loot tier comes from the structure's name (boss and treasure chests get the best loot).\n\nNew settings (settings screen or /pbloot modded): turn it on or off, change the chance, exclude a mod or structure, change a structure's tier, and check which tier a chest gets. /pbloot reset puts every setting back to default."
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.0+fabric-1.21.11.jar",
-  "project": 1793083,
-  "name": "Point Blank: Loot 2.1.0 - Fabric/Quilt 1.21.11",
+  "file": "uploads/smooch/smooch-1.0.1+fabric-26.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 26.2",
+  "game": [
+   "26.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+fabric-26.1.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 26.1 to 26.1.2",
+  "game": [
+   "26.1",
+   "26.1.1",
+   "26.1.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.21.8.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.21.6 to 1.21.8",
+  "game": [
+   "1.21.6",
+   "1.21.7",
+   "1.21.8"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.21.5.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.21.5",
+  "game": [
+   "1.21.5"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.21.4.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.21.2 to 1.21.4",
+  "game": [
+   "1.21.2",
+   "1.21.3",
+   "1.21.4"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.21.11.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.21.11",
   "game": [
    "1.21.11"
   ],
@@ -37,111 +555,206 @@
    "fabric",
    "quilt"
   ],
-  "changelog": "**Loot in modded structures.** Chests from other mods' structures (Apotheosis, YUNG's, When Dungeons Arise and more) now get Point Blank loot too, on by default. The loot tier comes from the structure's name (boss and treasure chests get the best loot).\n\nNew settings (settings screen or /pbloot modded): turn it on or off, change the chance, exclude a mod or structure, change a structure's tier, and check which tier a chest gets. /pbloot reset puts every setting back to default."
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.0+fabric-26.1.2.jar",
-  "project": 1793083,
-  "name": "Point Blank: Loot 2.1.0 - Fabric/Quilt 26.1.2",
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.21.10.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.21.9 to 1.21.10",
   "game": [
-   "26.1.2"
+   "1.21.9",
+   "1.21.10"
   ],
   "loaders": [
    "fabric",
    "quilt"
   ],
-  "changelog": "**Loot in modded structures.** Chests from other mods' structures (Apotheosis, YUNG's, When Dungeons Arise and more) now get Point Blank loot too, on by default. The loot tier comes from the structure's name (boss and treasure chests get the best loot).\n\nNew settings (settings screen or /pbloot modded): turn it on or off, change the chance, exclude a mod or structure, change a structure's tier, and check which tier a chest gets. /pbloot reset puts every setting back to default."
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.0+forge-1.20.1.jar",
-  "project": 1793083,
-  "name": "Point Blank: Loot 2.1.0 - Forge 1.20.1",
-  "game": [
-   "1.20.1"
-  ],
-  "loaders": [
-   "forge"
-  ],
-  "changelog": "**Loot in modded structures.** Chests from other mods' structures (Apotheosis, YUNG's, When Dungeons Arise and more) now get Point Blank loot too, on by default. The loot tier comes from the structure's name (boss and treasure chests get the best loot).\n\nNew settings (settings screen or /pbloot modded): turn it on or off, change the chance, exclude a mod or structure, change a structure's tier, and check which tier a chest gets. /pbloot reset puts every setting back to default."
- },
- {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.0+forge-1.21.1.jar",
-  "project": 1793083,
-  "name": "Point Blank: Loot 2.1.0 - Forge 1.21.1",
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.21.1.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.21 to 1.21.1",
   "game": [
    "1.21",
    "1.21.1"
   ],
   "loaders": [
-   "forge"
+   "fabric",
+   "quilt"
   ],
-  "changelog": "**Loot in modded structures.** Chests from other mods' structures (Apotheosis, YUNG's, When Dungeons Arise and more) now get Point Blank loot too, on by default. The loot tier comes from the structure's name (boss and treasure chests get the best loot).\n\nNew settings (settings screen or /pbloot modded): turn it on or off, change the chance, exclude a mod or structure, change a structure's tier, and check which tier a chest gets. /pbloot reset puts every setting back to default."
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.0+neoforge-1.21.1.jar",
-  "project": 1793083,
-  "name": "Point Blank: Loot 2.1.0 - NeoForge 1.21.1",
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.20.6.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.20.5 to 1.20.6",
   "game": [
-   "1.21",
-   "1.21.1"
+   "1.20.5",
+   "1.20.6"
   ],
   "loaders": [
-   "neoforge"
+   "fabric",
+   "quilt"
   ],
-  "changelog": "**Loot in modded structures.** Chests from other mods' structures (Apotheosis, YUNG's, When Dungeons Arise and more) now get Point Blank loot too, on by default. The loot tier comes from the structure's name (boss and treasure chests get the best loot).\n\nNew settings (settings screen or /pbloot modded): turn it on or off, change the chance, exclude a mod or structure, change a structure's tier, and check which tier a chest gets. /pbloot reset puts every setting back to default."
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.0+neoforge-1.21.11.jar",
-  "project": 1793083,
-  "name": "Point Blank: Loot 2.1.0 - NeoForge 1.21.11",
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.20.4.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.20.3 to 1.20.4",
   "game": [
-   "1.21.11"
+   "1.20.3",
+   "1.20.4"
   ],
   "loaders": [
-   "neoforge"
+   "fabric",
+   "quilt"
   ],
-  "changelog": "**Loot in modded structures.** Chests from other mods' structures (Apotheosis, YUNG's, When Dungeons Arise and more) now get Point Blank loot too, on by default. The loot tier comes from the structure's name (boss and treasure chests get the best loot).\n\nNew settings (settings screen or /pbloot modded): turn it on or off, change the chance, exclude a mod or structure, change a structure's tier, and check which tier a chest gets. /pbloot reset puts every setting back to default."
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.0+neoforge-26.1.2.jar",
-  "project": 1793083,
-  "name": "Point Blank: Loot 2.1.0 - NeoForge 26.1.2",
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.20.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.20.2",
   "game": [
-   "26.1.2"
+   "1.20.2"
   ],
   "loaders": [
-   "neoforge"
+   "fabric",
+   "quilt"
   ],
-  "changelog": "**Loot in modded structures.** Chests from other mods' structures (Apotheosis, YUNG's, When Dungeons Arise and more) now get Point Blank loot too, on by default. The loot tier comes from the structure's name (boss and treasure chests get the best loot).\n\nNew settings (settings screen or /pbloot modded): turn it on or off, change the chance, exclude a mod or structure, change a structure's tier, and check which tier a chest gets. /pbloot reset puts every setting back to default."
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
  },
  {
-  "file": "uploads/tacz-loot/tacz-loot-2.1.0+forge-1.20.1.jar",
-  "project": 1820169,
-  "name": "TACZ: Loot 2.1.0 - Forge 1.20.1",
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.20.1.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.20 to 1.20.1",
   "game": [
+   "1.20",
    "1.20.1"
   ],
   "loaders": [
-   "forge"
+   "fabric",
+   "quilt"
   ],
-  "changelog": "**Loot in modded structures.** Chests from other mods' structures (Apotheosis, YUNG's, When Dungeons Arise and more) now get TACZ loot too, on by default. The loot tier comes from the structure's name (boss and treasure chests get the best loot).\n\nNew settings (settings screen or /taczloot modded): turn it on or off, change the chance, exclude a mod or structure, change a structure's tier, and check which tier a chest gets.",
-  "requires": [
-   "timeless-and-classics-zero"
-  ]
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
  },
  {
-  "file": "uploads/tacz-loot/tacz-loot-2.1.0+neoforge-1.21.1.jar",
-  "project": 1820169,
-  "name": "TACZ: Loot 2.1.0 - NeoForge 1.21.1",
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.19.4.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.19.3 to 1.19.4",
   "game": [
-   "1.21.1"
+   "1.19.3",
+   "1.19.4"
   ],
   "loaders": [
-   "neoforge"
+   "fabric",
+   "quilt"
   ],
-  "changelog": "**Loot in modded structures.** Chests from other mods' structures (Apotheosis, YUNG's, When Dungeons Arise and more) now get TACZ loot too, on by default. The loot tier comes from the structure's name (boss and treasure chests get the best loot).\n\nNew settings (settings screen or /taczloot modded): turn it on or off, change the chance, exclude a mod or structure, change a structure's tier, and check which tier a chest gets.",
-  "requires": [
-   "timeless-and-classics-zero"
-  ]
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.19.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.19 to 1.19.2",
+  "game": [
+   "1.19",
+   "1.19.1",
+   "1.19.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.18.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.18 to 1.18.2",
+  "game": [
+   "1.18",
+   "1.18.1",
+   "1.18.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.17.1.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.17 to 1.17.1",
+  "game": [
+   "1.17",
+   "1.17.1"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.16.5.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric/Quilt 1.16.2 to 1.16.5",
+  "game": [
+   "1.16.2",
+   "1.16.3",
+   "1.16.4",
+   "1.16.5"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.16.1.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric 1.16 to 1.16.1",
+  "game": [
+   "1.16",
+   "1.16.1"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.15.2.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric 1.15 to 1.15.2",
+  "game": [
+   "1.15",
+   "1.15.1",
+   "1.15.2"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
+ },
+ {
+  "file": "uploads/smooch/smooch-1.0.1+fabric-1.14.4.jar",
+  "project": 1820177,
+  "name": "Smooch 1.0.1 - Fabric 1.14 to 1.14.4",
+  "game": [
+   "1.14",
+   "1.14.1",
+   "1.14.2",
+   "1.14.3",
+   "1.14.4"
+  ],
+  "loaders": [
+   "fabric"
+  ],
+  "changelog": "Kiss other players: crouch or press K next to a friend. Hearts, kiss sound and a short heal. Settings screen and config file."
  }
 ]
