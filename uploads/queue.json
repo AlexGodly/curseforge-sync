@@ -1,90 +1,45 @@
 [
  {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_datapack_1.14-1.14.4.zip",
-  "project": 1825323,
-  "name": "Alex's Mob Heads 1.0.1 - Data pack for 1.14 to 1.14.4",
+  "file": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Rare Recipes 1.0.2 - Data pack for 1.13 to 1.20.1",
   "game": [
+   "1.13",
+   "1.13.1",
+   "1.13.2",
    "1.14",
    "1.14.1",
    "1.14.2",
    "1.14.3",
-   "1.14.4"
-  ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
- },
- {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_datapack_1.15-1.15.2.zip",
-  "project": 1825323,
-  "name": "Alex's Mob Heads 1.0.1 - Data pack for 1.15 to 1.15.2",
-  "game": [
+   "1.14.4",
    "1.15",
    "1.15.1",
-   "1.15.2"
-  ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
- },
- {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_datapack_1.16-1.16.5.zip",
-  "project": 1825323,
-  "name": "Alex's Mob Heads 1.0.1 - Data pack for 1.16 to 1.16.5",
-  "game": [
+   "1.15.2",
    "1.16",
    "1.16.1",
    "1.16.2",
    "1.16.3",
    "1.16.4",
-   "1.16.5"
-  ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
- },
- {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_datapack_1.17-1.17.1.zip",
-  "project": 1825323,
-  "name": "Alex's Mob Heads 1.0.1 - Data pack for 1.17 to 1.17.1",
-  "game": [
+   "1.16.5",
    "1.17",
-   "1.17.1"
-  ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
- },
- {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_datapack_1.18-1.18.2.zip",
-  "project": 1825323,
-  "name": "Alex's Mob Heads 1.0.1 - Data pack for 1.18 to 1.18.2",
-  "game": [
+   "1.17.1",
    "1.18",
    "1.18.1",
-   "1.18.2"
-  ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
- },
- {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_datapack_1.19-1.19.4.zip",
-  "project": 1825323,
-  "name": "Alex's Mob Heads 1.0.1 - Data pack for 1.19 to 1.19.4",
-  "game": [
+   "1.18.2",
    "1.19",
    "1.19.1",
    "1.19.2",
    "1.19.3",
-   "1.19.4"
-  ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
- },
- {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_datapack_1.20-1.20.1.zip",
-  "project": 1825323,
-  "name": "Alex's Mob Heads 1.0.1 - Data pack for 1.20 to 1.20.1",
-  "game": [
+   "1.19.4",
    "1.20",
    "1.20.1"
   ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
+  "changelog": "The full Rare Recipes pack is now the main download. Want just one item? The single-item files are listed under this file as additional files."
  },
  {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_datapack_1.20.2-26.3.zip",
-  "project": 1825323,
-  "name": "Alex's Mob Heads 1.0.1 - Data pack for 1.20.2 to 26.3",
+  "file": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Rare Recipes 1.0.2 - Data pack for 1.20.2 to 26.3",
   "game": [
    "1.20.2",
    "1.20.3",
@@ -109,121 +64,37 @@
    "26.2",
    "26.3"
   ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
+  "changelog": "The full Rare Recipes pack is now the main download. Want just one item? The single-item files are listed under this file as additional files."
  },
  {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_mod_1.14-1.14.4.jar",
-  "project": 1826446,
-  "name": "Alex's Mob Heads 1.0.1 - Mod for 1.14 to 1.14.4",
+  "file": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Rare Recipes 1.0.2 - Mod for 1.14 to 1.20.1",
   "game": [
    "1.14",
    "1.14.1",
    "1.14.2",
    "1.14.3",
-   "1.14.4"
-  ],
-  "loaders": [
-   "fabric",
-   "forge",
-   "neoforge",
-   "quilt"
-  ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
- },
- {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_mod_1.15-1.15.2.jar",
-  "project": 1826446,
-  "name": "Alex's Mob Heads 1.0.1 - Mod for 1.15 to 1.15.2",
-  "game": [
+   "1.14.4",
    "1.15",
    "1.15.1",
-   "1.15.2"
-  ],
-  "loaders": [
-   "fabric",
-   "forge",
-   "neoforge",
-   "quilt"
-  ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
- },
- {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_mod_1.16-1.16.5.jar",
-  "project": 1826446,
-  "name": "Alex's Mob Heads 1.0.1 - Mod for 1.16 to 1.16.5",
-  "game": [
+   "1.15.2",
    "1.16",
    "1.16.1",
    "1.16.2",
    "1.16.3",
    "1.16.4",
-   "1.16.5"
-  ],
-  "loaders": [
-   "fabric",
-   "forge",
-   "neoforge",
-   "quilt"
-  ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
- },
- {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_mod_1.17-1.17.1.jar",
-  "project": 1826446,
-  "name": "Alex's Mob Heads 1.0.1 - Mod for 1.17 to 1.17.1",
-  "game": [
+   "1.16.5",
    "1.17",
-   "1.17.1"
-  ],
-  "loaders": [
-   "fabric",
-   "forge",
-   "neoforge",
-   "quilt"
-  ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
- },
- {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_mod_1.18-1.18.2.jar",
-  "project": 1826446,
-  "name": "Alex's Mob Heads 1.0.1 - Mod for 1.18 to 1.18.2",
-  "game": [
+   "1.17.1",
    "1.18",
    "1.18.1",
-   "1.18.2"
-  ],
-  "loaders": [
-   "fabric",
-   "forge",
-   "neoforge",
-   "quilt"
-  ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
- },
- {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_mod_1.19-1.19.4.jar",
-  "project": 1826446,
-  "name": "Alex's Mob Heads 1.0.1 - Mod for 1.19 to 1.19.4",
-  "game": [
+   "1.18.2",
    "1.19",
    "1.19.1",
    "1.19.2",
    "1.19.3",
-   "1.19.4"
-  ],
-  "loaders": [
-   "fabric",
-   "forge",
-   "neoforge",
-   "quilt"
-  ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
- },
- {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_mod_1.20-1.20.1.jar",
-  "project": 1826446,
-  "name": "Alex's Mob Heads 1.0.1 - Mod for 1.20 to 1.20.1",
-  "game": [
+   "1.19.4",
    "1.20",
    "1.20.1"
   ],
@@ -233,12 +104,12 @@
    "neoforge",
    "quilt"
   ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
+  "changelog": "The full Rare Recipes pack is now the main download. Want just one item? The single-item files are listed under this file as additional files."
  },
  {
-  "file": "uploads/alexs-mob-heads/alexs_mob_heads_1.0.1_mod_1.20.2-26.3.jar",
-  "project": 1826446,
-  "name": "Alex's Mob Heads 1.0.1 - Mod for 1.20.2 to 26.3",
+  "file": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Rare Recipes 1.0.2 - Mod for 1.20.2 to 26.3",
   "game": [
    "1.20.2",
    "1.20.3",
@@ -269,6 +140,1095 @@
    "neoforge",
    "quilt"
   ],
-  "changelog": "Renamed to Alex's Mob Heads. Commands now start with /function alexs_mob_heads: (type /function alexs_mob_heads:help to see them). Settings reset to the defaults once after updating."
+  "changelog": "The full Rare Recipes pack is now the main download. Want just one item? The single-item files are listed under this file as additional files."
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_cheap_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Enchanted Golden Apple only - Cheap edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_enchanted_golden_apple_cheap_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_cheap_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_cheap_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Enchanted Golden Apple only - Cheap edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_enchanted_golden_apple_cheap_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_cheap_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_cheap_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Enchanted Golden Apple only - Cheap edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_enchanted_golden_apple_cheap_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_cheap_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Enchanted Golden Apple only - Cheap edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_enchanted_golden_apple_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_cheap_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_expensive_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Enchanted Golden Apple only - Expensive edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_enchanted_golden_apple_expensive_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_expensive_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_expensive_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Enchanted Golden Apple only - Expensive edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_enchanted_golden_apple_expensive_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_expensive_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_expensive_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Enchanted Golden Apple only - Expensive edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_enchanted_golden_apple_expensive_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_expensive_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Enchanted Golden Apple only - Expensive edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_enchanted_golden_apple_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_expensive_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_normal_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Enchanted Golden Apple only - Normal edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_enchanted_golden_apple_normal_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_normal_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_normal_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Enchanted Golden Apple only - Normal edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_enchanted_golden_apple_normal_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_normal_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_normal_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Enchanted Golden Apple only - Normal edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_enchanted_golden_apple_normal_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_normal_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Enchanted Golden Apple only - Normal edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_enchanted_golden_apple_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_enchanted_golden_apple_normal_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_trident_cheap_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Trident only - Cheap edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_trident_cheap_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_trident_cheap_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_trident_cheap_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Trident only - Cheap edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_trident_cheap_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_trident_cheap_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_trident_cheap_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Trident only - Cheap edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_trident_cheap_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_trident_cheap_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_trident_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Trident only - Cheap edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_trident_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_trident_cheap_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_trident_expensive_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Trident only - Expensive edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_trident_expensive_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_trident_expensive_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_trident_expensive_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Trident only - Expensive edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_trident_expensive_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_trident_expensive_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_trident_expensive_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Trident only - Expensive edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_trident_expensive_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_trident_expensive_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_trident_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Trident only - Expensive edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_trident_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_trident_expensive_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_trident_normal_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Trident only - Normal edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_trident_normal_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_trident_normal_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_trident_normal_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Trident only - Normal edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_trident_normal_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_trident_normal_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_trident_normal_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Trident only - Normal edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_trident_normal_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_trident_normal_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_trident_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Trident only - Normal edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_trident_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_trident_normal_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_heart_of_the_sea_cheap_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Heart of the Sea only - Cheap edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_heart_of_the_sea_cheap_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_heart_of_the_sea_cheap_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_heart_of_the_sea_cheap_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Heart of the Sea only - Cheap edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_heart_of_the_sea_cheap_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_heart_of_the_sea_cheap_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_heart_of_the_sea_cheap_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Heart of the Sea only - Cheap edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_heart_of_the_sea_cheap_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_heart_of_the_sea_cheap_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_heart_of_the_sea_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Heart of the Sea only - Cheap edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_heart_of_the_sea_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_heart_of_the_sea_cheap_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_heart_of_the_sea_expensive_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Heart of the Sea only - Expensive edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_heart_of_the_sea_expensive_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_heart_of_the_sea_expensive_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_heart_of_the_sea_expensive_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Heart of the Sea only - Expensive edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_heart_of_the_sea_expensive_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_heart_of_the_sea_expensive_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_heart_of_the_sea_expensive_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Heart of the Sea only - Expensive edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_heart_of_the_sea_expensive_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_heart_of_the_sea_expensive_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_heart_of_the_sea_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Heart of the Sea only - Expensive edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_heart_of_the_sea_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_heart_of_the_sea_expensive_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_heart_of_the_sea_normal_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Heart of the Sea only - Normal edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_heart_of_the_sea_normal_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_heart_of_the_sea_normal_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_heart_of_the_sea_normal_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Heart of the Sea only - Normal edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_heart_of_the_sea_normal_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_heart_of_the_sea_normal_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_heart_of_the_sea_normal_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Heart of the Sea only - Normal edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_heart_of_the_sea_normal_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_heart_of_the_sea_normal_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_heart_of_the_sea_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Heart of the Sea only - Normal edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_heart_of_the_sea_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_heart_of_the_sea_normal_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_nether_star_cheap_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Nether Star only - Cheap edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_nether_star_cheap_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_nether_star_cheap_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_nether_star_cheap_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Nether Star only - Cheap edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_nether_star_cheap_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_nether_star_cheap_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_nether_star_cheap_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Nether Star only - Cheap edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_nether_star_cheap_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_nether_star_cheap_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_nether_star_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Nether Star only - Cheap edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_nether_star_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_nether_star_cheap_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_nether_star_normal_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Nether Star only - Normal edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_nether_star_normal_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_nether_star_normal_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_nether_star_normal_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Nether Star only - Normal edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_nether_star_normal_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_nether_star_normal_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_nether_star_normal_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Nether Star only - Normal edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_nether_star_normal_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_nether_star_normal_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_nether_star_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Nether Star only - Normal edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_nether_star_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_nether_star_normal_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_nether_star_expensive_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Nether Star only - Expensive edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_nether_star_expensive_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_nether_star_expensive_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_nether_star_expensive_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Nether Star only - Expensive edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_nether_star_expensive_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_nether_star_expensive_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_nether_star_expensive_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Nether Star only - Expensive edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_nether_star_expensive_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_nether_star_expensive_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_nether_star_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Nether Star only - Expensive edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_nether_star_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_nether_star_expensive_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_shulker_shell_cheap_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Shulker Shell only - Cheap edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_shulker_shell_cheap_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_shulker_shell_cheap_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_shulker_shell_cheap_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Shulker Shell only - Cheap edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_shulker_shell_cheap_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_shulker_shell_cheap_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_shulker_shell_cheap_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Shulker Shell only - Cheap edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_shulker_shell_cheap_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_shulker_shell_cheap_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_shulker_shell_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Shulker Shell only - Cheap edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_shulker_shell_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_shulker_shell_cheap_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_shulker_shell_normal_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Shulker Shell only - Normal edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_shulker_shell_normal_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_shulker_shell_normal_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_shulker_shell_normal_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Shulker Shell only - Normal edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_shulker_shell_normal_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_shulker_shell_normal_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_shulker_shell_normal_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Shulker Shell only - Normal edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_shulker_shell_normal_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_shulker_shell_normal_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_shulker_shell_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Shulker Shell only - Normal edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_shulker_shell_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_shulker_shell_normal_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_shulker_shell_expensive_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Shulker Shell only - Expensive edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_shulker_shell_expensive_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_shulker_shell_expensive_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_shulker_shell_expensive_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Shulker Shell only - Expensive edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_shulker_shell_expensive_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_shulker_shell_expensive_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_shulker_shell_expensive_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Shulker Shell only - Expensive edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_shulker_shell_expensive_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_shulker_shell_expensive_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_shulker_shell_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Shulker Shell only - Expensive edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_shulker_shell_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_shulker_shell_expensive_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_cheap_1.0.0_datapack_1.20-1.20.1.zip",
+  "project": 1821733,
+  "name": "Netherite Upgrade Template only - Cheap edition - Data pack for 1.20 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_netherite_upgrade_template_cheap_1.0.0_datapack_1.20-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_cheap_1.0.0_datapack_1.20-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_cheap_1.0.0_mod_1.20-1.20.1.jar",
+  "project": 1821737,
+  "name": "Netherite Upgrade Template only - Cheap edition - Mod for 1.20 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_netherite_upgrade_template_cheap_1.0.0_mod_1.20-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_cheap_1.0.0_mod_1.20-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_cheap_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Netherite Upgrade Template only - Cheap edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_netherite_upgrade_template_cheap_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_cheap_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Netherite Upgrade Template only - Cheap edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_netherite_upgrade_template_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_cheap_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_normal_1.0.0_datapack_1.20-1.20.1.zip",
+  "project": 1821733,
+  "name": "Netherite Upgrade Template only - Normal edition - Data pack for 1.20 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_netherite_upgrade_template_normal_1.0.0_datapack_1.20-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_normal_1.0.0_datapack_1.20-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_normal_1.0.0_mod_1.20-1.20.1.jar",
+  "project": 1821737,
+  "name": "Netherite Upgrade Template only - Normal edition - Mod for 1.20 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_netherite_upgrade_template_normal_1.0.0_mod_1.20-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_normal_1.0.0_mod_1.20-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_normal_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Netherite Upgrade Template only - Normal edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_netherite_upgrade_template_normal_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_normal_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Netherite Upgrade Template only - Normal edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_netherite_upgrade_template_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_normal_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_expensive_1.0.0_datapack_1.20-1.20.1.zip",
+  "project": 1821733,
+  "name": "Netherite Upgrade Template only - Expensive edition - Data pack for 1.20 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_netherite_upgrade_template_expensive_1.0.0_datapack_1.20-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_expensive_1.0.0_datapack_1.20-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_expensive_1.0.0_mod_1.20-1.20.1.jar",
+  "project": 1821737,
+  "name": "Netherite Upgrade Template only - Expensive edition - Mod for 1.20 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_netherite_upgrade_template_expensive_1.0.0_mod_1.20-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_expensive_1.0.0_mod_1.20-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_expensive_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Netherite Upgrade Template only - Expensive edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_netherite_upgrade_template_expensive_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_expensive_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Netherite Upgrade Template only - Expensive edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_netherite_upgrade_template_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_netherite_upgrade_template_expensive_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_saddle_cheap_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Saddle only - Cheap edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_saddle_cheap_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_saddle_cheap_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_saddle_cheap_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Saddle only - Cheap edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_saddle_cheap_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_saddle_cheap_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_saddle_cheap_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Saddle only - Cheap edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_saddle_cheap_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_saddle_cheap_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_saddle_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Saddle only - Cheap edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_saddle_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_saddle_cheap_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_saddle_normal_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Saddle only - Normal edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_saddle_normal_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_saddle_normal_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_saddle_normal_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Saddle only - Normal edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_saddle_normal_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_saddle_normal_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_saddle_normal_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Saddle only - Normal edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_saddle_normal_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_saddle_normal_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_saddle_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Saddle only - Normal edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_saddle_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_saddle_normal_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_saddle_expensive_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Saddle only - Expensive edition - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_saddle_expensive_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_saddle_expensive_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_saddle_expensive_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Saddle only - Expensive edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_saddle_expensive_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_saddle_expensive_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_saddle_expensive_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Saddle only - Expensive edition - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_saddle_expensive_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_saddle_expensive_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_saddle_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Saddle only - Expensive edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_saddle_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_saddle_expensive_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_horse_armor_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Horse Armor only - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_horse_armor_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_horse_armor_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_horse_armor_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Horse Armor only - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_horse_armor_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_horse_armor_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_horse_armor_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Horse Armor only - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_horse_armor_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_horse_armor_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_horse_armor_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Horse Armor only - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_horse_armor_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_horse_armor_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_name_tag_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Name Tag only - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_name_tag_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_name_tag_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_name_tag_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Name Tag only - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_name_tag_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_name_tag_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_name_tag_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Name Tag only - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_name_tag_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_name_tag_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_name_tag_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Name Tag only - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_name_tag_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_name_tag_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_chainmail_armor_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Chainmail Armor only - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_chainmail_armor_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_chainmail_armor_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_chainmail_armor_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Chainmail Armor only - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_chainmail_armor_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_chainmail_armor_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_chainmail_armor_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Chainmail Armor only - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_chainmail_armor_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_chainmail_armor_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_chainmail_armor_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Chainmail Armor only - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_chainmail_armor_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_chainmail_armor_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_bell_1.0.0_datapack_1.14-1.20.1.zip",
+  "project": 1821733,
+  "name": "Bell only - Data pack for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_bell_1.0.0_datapack_1.14-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_bell_1.0.0_datapack_1.14-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_bell_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Bell only - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_bell_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_bell_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_bell_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Bell only - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_bell_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_bell_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_bell_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Bell only - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_bell_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_bell_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_cobweb_1.0.0_datapack_1.13-1.20.1.zip",
+  "project": 1821733,
+  "name": "Cobweb only - Data pack for 1.13 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_cobweb_1.0.0_datapack_1.13-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/craftable_cobweb_1.0.0_datapack_1.13-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_cobweb_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Cobweb only - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_cobweb_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_cobweb_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_cobweb_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Cobweb only - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_cobweb_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/craftable_cobweb_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_cobweb_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Cobweb only - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_cobweb_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_cobweb_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/rotten_flesh_to_leather_1.0.0_datapack_1.13-1.13.2.zip",
+  "project": 1821733,
+  "name": "Rotten Flesh to Leather only - Data pack for 1.13 to 1.13.2",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "rotten_flesh_to_leather_1.0.0_datapack_1.13-1.13.2.zip",
+  "key": "uploads/rare-recipes/items/rotten_flesh_to_leather_1.0.0_datapack_1.13-1.13.2.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/rotten_flesh_to_leather_1.0.0_datapack_1.14-1.20.1.zip",
+  "project": 1821733,
+  "name": "Rotten Flesh to Leather only - Data pack for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.13-1.20.1.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "rotten_flesh_to_leather_1.0.0_datapack_1.14-1.20.1.zip",
+  "key": "uploads/rare-recipes/items/rotten_flesh_to_leather_1.0.0_datapack_1.14-1.20.1.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/rotten_flesh_to_leather_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Rotten Flesh to Leather only - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "rotten_flesh_to_leather_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/rotten_flesh_to_leather_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/rotten_flesh_to_leather_1.0.0_datapack_1.20.2-26.3.zip",
+  "project": 1821733,
+  "name": "Rotten Flesh to Leather only - Data pack for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_datapack_1.20.2-26.3.zip",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "rotten_flesh_to_leather_1.0.0_datapack_1.20.2-26.3.zip",
+  "key": "uploads/rare-recipes/items/rotten_flesh_to_leather_1.0.0_datapack_1.20.2-26.3.zip#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/rotten_flesh_to_leather_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Rotten Flesh to Leather only - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "rotten_flesh_to_leather_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/rotten_flesh_to_leather_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_totem_cheap_1.0.1_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Totem of Undying only - Cheap edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_totem_cheap_1.0.1_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_totem_cheap_1.0.1_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_totem_cheap_1.0.1_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Totem of Undying only - Cheap edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_totem_cheap_1.0.1_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_totem_cheap_1.0.1_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_totem_expensive_1.0.1_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Totem of Undying only - Expensive edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_totem_expensive_1.0.1_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_totem_expensive_1.0.1_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_totem_expensive_1.0.1_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Totem of Undying only - Expensive edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_totem_expensive_1.0.1_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_totem_expensive_1.0.1_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_totem_normal_1.0.1_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Totem of Undying only - Normal edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_totem_normal_1.0.1_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_totem_normal_1.0.1_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_totem_normal_1.0.1_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Totem of Undying only - Normal edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_totem_normal_1.0.1_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_totem_normal_1.0.1_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_elytra_cheap_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Elytra only - Cheap edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_elytra_cheap_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_elytra_cheap_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_elytra_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Elytra only - Cheap edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_elytra_cheap_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_elytra_cheap_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_elytra_expensive_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Elytra only - Expensive edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_elytra_expensive_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_elytra_expensive_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_elytra_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Elytra only - Expensive edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_elytra_expensive_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_elytra_expensive_1.0.0_mod_1.20.2-26.3.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_elytra_normal_1.0.0_mod_1.14-1.20.1.jar",
+  "project": 1821737,
+  "name": "Elytra only - Normal edition - Mod for 1.14 to 1.20.1",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.14-1.20.1.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_elytra_normal_1.0.0_mod_1.14-1.20.1.jar",
+  "key": "uploads/rare-recipes/items/craftable_elytra_normal_1.0.0_mod_1.14-1.20.1.jar#additional"
+ },
+ {
+  "file": "uploads/rare-recipes/items/craftable_elytra_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "project": 1821737,
+  "name": "Elytra only - Normal edition - Mod for 1.20.2 to 26.3",
+  "parent": "uploads/rare-recipes/rare_recipes_1.0.2_mod_1.20.2-26.3.jar",
+  "changelog": "Single-item file. Most players want the full Rare Recipes file above.",
+  "upload_as": "craftable_elytra_normal_1.0.0_mod_1.20.2-26.3.jar",
+  "key": "uploads/rare-recipes/items/craftable_elytra_normal_1.0.0_mod_1.20.2-26.3.jar#additional"
  }
 ]

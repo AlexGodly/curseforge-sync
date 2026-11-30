@@ -19,7 +19,8 @@ def main():
     cfv = cf_versions()
     failures = 0
     for e in queue:
-        if e["file"] in done:
+        key = e.get("key", e["file"])
+        if key in done:
             continue
         game = [cfv[("mc", g)] for g in e["game"] if ("mc", g) in cfv]
         loaders = e.get("loaders", [])
@@ -28,6 +29,11 @@ def main():
             game += [cfv[k] for k in (("env", "Client"), ("env", "Server")) if k in cfv]
         meta = {"changelog": e.get("changelog") or "Update.", "changelogType": "markdown",
                 "displayName": e["name"], "gameVersions": game, "releaseType": "release"}
+        if e.get("parent"):
+            # Additional file under a main file: CurseForge takes no game versions or relations here.
+            meta = {"changelog": meta["changelog"], "changelogType": "markdown",
+                    "displayName": e["name"], "releaseType": "release", "parentFileID": done[e["parent"]]}
+            loaders = []
         rel = [{"slug": r, "type": "requiredDependency"} for r in e.get("requires", [])]
         if "fabric" in loaders:
             rel.append({"slug": FABRIC_API, "type": "requiredDependency"})
@@ -38,7 +44,7 @@ def main():
             continue
         try:
             fid = upload(e["project"], os.path.basename(e["file"]), open(e["file"], "rb").read(), meta)
-            done[e["file"]] = fid
+            done[key] = fid
             json.dump(done, open(done_path, "w"), indent=1)
             time.sleep(2)
         except urllib.error.HTTPError as err:
