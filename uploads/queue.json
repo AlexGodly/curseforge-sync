@@ -1,8 +1,8 @@
 [
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+fabric-1.20.1.jar",
+  "file": "uploads/point-blank-loot/point-blank-loot-2.2.0+fabric-1.20.1.jar",
   "project": 1793083,
-  "name": "Point Blank: Loot 2.1.1 - Fabric/Quilt 1.20.1",
+  "name": "Point Blank: Loot 2.2.0 - Fabric/Quilt 1.20.1",
   "game": [
    "1.20.1"
   ],
@@ -10,12 +10,12 @@
    "fabric",
    "quilt"
   ],
-  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
+  "changelog": "**Guns come with matching ammo and attachments.** Every gun found in a chest, Point Blank's own guns and gun pack guns, now comes with ammo it actually uses and an attachment that fits it. All on by default.\n\nNew settings (settings screen or /pbloot): pbGunAmmo, pbGunAttachments, gunPackAmmo, gunPackAttachments and attachmentsPerGun (1 to 5). Turn them off to roll guns, ammo and attachments separately like before.\n\nAlso includes the 2.1.1 fix for When Dungeons Arise chests."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+fabric-1.21.1.jar",
+  "file": "uploads/point-blank-loot/point-blank-loot-2.2.0+fabric-1.21.1.jar",
   "project": 1793083,
-  "name": "Point Blank: Loot 2.1.1 - Fabric/Quilt 1.21.1",
+  "name": "Point Blank: Loot 2.2.0 - Fabric/Quilt 1.21.1",
   "game": [
    "1.21",
    "1.21.1"
@@ -24,12 +24,12 @@
    "fabric",
    "quilt"
   ],
-  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
+  "changelog": "**Guns come with matching ammo and attachments.** Every gun found in a chest, Point Blank's own guns and gun pack guns, now comes with ammo it actually uses and an attachment that fits it. All on by default.\n\nNew settings (settings screen or /pbloot): pbGunAmmo, pbGunAttachments, gunPackAmmo, gunPackAttachments and attachmentsPerGun (1 to 5). Turn them off to roll guns, ammo and attachments separately like before.\n\nAlso includes the 2.1.1 fix for When Dungeons Arise chests."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+fabric-1.21.11.jar",
+  "file": "uploads/point-blank-loot/point-blank-loot-2.2.0+fabric-1.21.11.jar",
   "project": 1793083,
-  "name": "Point Blank: Loot 2.1.1 - Fabric/Quilt 1.21.11",
+  "name": "Point Blank: Loot 2.2.0 - Fabric/Quilt 1.21.11",
   "game": [
    "1.21.11"
   ],
@@ -37,12 +37,12 @@
    "fabric",
    "quilt"
   ],
-  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
+  "changelog": "**Guns come with matching ammo and attachments.** Every gun found in a chest, Point Blank's own guns and gun pack guns, now comes with ammo it actually uses and an attachment that fits it. All on by default.\n\nNew settings (settings screen or /pbloot): pbGunAmmo, pbGunAttachments, gunPackAmmo, gunPackAttachments and attachmentsPerGun (1 to 5). Turn them off to roll guns, ammo and attachments separately like before.\n\nAlso includes the 2.1.1 fix for When Dungeons Arise chests."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+fabric-26.1.2.jar",
+  "file": "uploads/point-blank-loot/point-blank-loot-2.2.0+fabric-26.1.2.jar",
   "project": 1793083,
-  "name": "Point Blank: Loot 2.1.1 - Fabric/Quilt 26.1.2",
+  "name": "Point Blank: Loot 2.2.0 - Fabric/Quilt 26.1.2",
   "game": [
    "26.1.2"
   ],
@@ -50,24 +50,24 @@
    "fabric",
    "quilt"
   ],
-  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
+  "changelog": "**Guns come with matching ammo and attachments.** Every gun found in a chest, Point Blank's own guns and gun pack guns, now comes with ammo it actually uses and an attachment that fits it. All on by default.\n\nNew settings (settings screen or /pbloot): pbGunAmmo, pbGunAttachments, gunPackAmmo, gunPackAttachments and attachmentsPerGun (1 to 5). Turn them off to roll guns, ammo and attachments separately like before.\n\nAlso includes the 2.1.1 fix for When Dungeons Arise chests."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+forge-1.20.1.jar",
+  "file": "uploads/point-blank-loot/point-blank-loot-2.2.0+forge-1.20.1.jar",
   "project": 1793083,
-  "name": "Point Blank: Loot 2.1.1 - Forge 1.20.1",
+  "name": "Point Blank: Loot 2.2.0 - Forge 1.20.1",
   "game": [
    "1.20.1"
   ],
   "loaders": [
    "forge"
   ],
-  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
+  "changelog": "**Guns come with matching ammo and attachments.** Every gun found in a chest, Point Blank's own guns and gun pack guns, now comes with ammo it actually uses and an attachment that fits it. All on by default.\n\nNew settings (settings screen or /pbloot): pbGunAmmo, pbGunAttachments, gunPackAmmo, gunPackAttachments and attachmentsPerGun (1 to 5). Turn them off to roll guns, ammo and attachments separately like before.\n\nAlso includes the 2.1.1 fix for When Dungeons Arise chests."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+forge-1.21.1.jar",
+  "file": "uploads/point-blank-loot/point-blank-loot-2.2.0+forge-1.21.1.jar",
   "project": 1793083,
-  "name": "Point Blank: Loot 2.1.1 - Forge 1.21.1",
+  "name": "Point Blank: Loot 2.2.0 - Forge 1.21.1",
   "game": [
    "1.21",
    "1.21.1"
@@ -75,12 +75,12 @@
   "loaders": [
    "forge"
   ],
-  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
+  "changelog": "**Guns come with matching ammo and attachments.** Every gun found in a chest, Point Blank's own guns and gun pack guns, now comes with ammo it actually uses and an attachment that fits it. All on by default.\n\nNew settings (settings screen or /pbloot): pbGunAmmo, pbGunAttachments, gunPackAmmo, gunPackAttachments and attachmentsPerGun (1 to 5). Turn them off to roll guns, ammo and attachments separately like before.\n\nAlso includes the 2.1.1 fix for When Dungeons Arise chests."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+neoforge-1.21.1.jar",
+  "file": "uploads/point-blank-loot/point-blank-loot-2.2.0+neoforge-1.21.1.jar",
   "project": 1793083,
-  "name": "Point Blank: Loot 2.1.1 - NeoForge 1.21.1",
+  "name": "Point Blank: Loot 2.2.0 - NeoForge 1.21.1",
   "game": [
    "1.21",
    "1.21.1"
@@ -88,58 +88,58 @@
   "loaders": [
    "neoforge"
   ],
-  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
+  "changelog": "**Guns come with matching ammo and attachments.** Every gun found in a chest, Point Blank's own guns and gun pack guns, now comes with ammo it actually uses and an attachment that fits it. All on by default.\n\nNew settings (settings screen or /pbloot): pbGunAmmo, pbGunAttachments, gunPackAmmo, gunPackAttachments and attachmentsPerGun (1 to 5). Turn them off to roll guns, ammo and attachments separately like before.\n\nAlso includes the 2.1.1 fix for When Dungeons Arise chests."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+neoforge-1.21.11.jar",
+  "file": "uploads/point-blank-loot/point-blank-loot-2.2.0+neoforge-1.21.11.jar",
   "project": 1793083,
-  "name": "Point Blank: Loot 2.1.1 - NeoForge 1.21.11",
+  "name": "Point Blank: Loot 2.2.0 - NeoForge 1.21.11",
   "game": [
    "1.21.11"
   ],
   "loaders": [
    "neoforge"
   ],
-  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
+  "changelog": "**Guns come with matching ammo and attachments.** Every gun found in a chest, Point Blank's own guns and gun pack guns, now comes with ammo it actually uses and an attachment that fits it. All on by default.\n\nNew settings (settings screen or /pbloot): pbGunAmmo, pbGunAttachments, gunPackAmmo, gunPackAttachments and attachmentsPerGun (1 to 5). Turn them off to roll guns, ammo and attachments separately like before.\n\nAlso includes the 2.1.1 fix for When Dungeons Arise chests."
  },
  {
-  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+neoforge-26.1.2.jar",
+  "file": "uploads/point-blank-loot/point-blank-loot-2.2.0+neoforge-26.1.2.jar",
   "project": 1793083,
-  "name": "Point Blank: Loot 2.1.1 - NeoForge 26.1.2",
+  "name": "Point Blank: Loot 2.2.0 - NeoForge 26.1.2",
   "game": [
    "26.1.2"
   ],
   "loaders": [
    "neoforge"
   ],
-  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
+  "changelog": "**Guns come with matching ammo and attachments.** Every gun found in a chest, Point Blank's own guns and gun pack guns, now comes with ammo it actually uses and an attachment that fits it. All on by default.\n\nNew settings (settings screen or /pbloot): pbGunAmmo, pbGunAttachments, gunPackAmmo, gunPackAttachments and attachmentsPerGun (1 to 5). Turn them off to roll guns, ammo and attachments separately like before.\n\nAlso includes the 2.1.1 fix for When Dungeons Arise chests."
  },
  {
-  "file": "uploads/tacz-loot/tacz-loot-2.1.1+forge-1.20.1.jar",
+  "file": "uploads/tacz-loot/tacz-loot-2.2.0+forge-1.20.1.jar",
   "project": 1820169,
-  "name": "TACZ: Loot 2.1.1 - Forge 1.20.1",
+  "name": "TACZ: Loot 2.2.0 - Forge 1.20.1",
   "game": [
    "1.20.1"
   ],
   "loaders": [
    "forge"
   ],
-  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now.",
+  "changelog": "**Guns come with matching ammo and attachments.** Every gun found in a chest, TACZ's own guns and gun pack guns, now comes with ammo it actually uses and an attachment that fits it. All on by default.\n\nNew settings (settings screen or /taczloot): taczGunAmmo, taczGunAttachments, gunPackAmmo, gunPackAttachments and attachmentsPerGun (1 to 5). Turn them off to roll guns, ammo and attachments separately like before.\n\nAlso includes the 2.1.1 fix for When Dungeons Arise chests.",
   "requires": [
    "timeless-and-classics-zero"
   ]
  },
  {
-  "file": "uploads/tacz-loot/tacz-loot-2.1.1+neoforge-1.21.1.jar",
+  "file": "uploads/tacz-loot/tacz-loot-2.2.0+neoforge-1.21.1.jar",
   "project": 1820169,
-  "name": "TACZ: Loot 2.1.1 - NeoForge 1.21.1",
+  "name": "TACZ: Loot 2.2.0 - NeoForge 1.21.1",
   "game": [
    "1.21.1"
   ],
   "loaders": [
    "neoforge"
   ],
-  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now.",
+  "changelog": "**Guns come with matching ammo and attachments.** Every gun found in a chest, TACZ's own guns and gun pack guns, now comes with ammo it actually uses and an attachment that fits it. All on by default.\n\nNew settings (settings screen or /taczloot): taczGunAmmo, taczGunAttachments, gunPackAmmo, gunPackAttachments and attachmentsPerGun (1 to 5). Turn them off to roll guns, ammo and attachments separately like before.\n\nAlso includes the 2.1.1 fix for When Dungeons Arise chests.",
   "requires": [
    "timeless-and-classics-zero"
   ]
