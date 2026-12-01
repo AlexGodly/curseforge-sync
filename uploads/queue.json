@@ -1,186 +1,147 @@
 [
  {
-  "file": "uploads/graves-vanilla/alexs_graves_vanilla_1.0.0_datapack_1.20.3-26.3.zip",
-  "project": 1843491,
-  "name": "Alex's Graves (Vanilla Edition) 1.0.0 - Data pack for 1.20.3 to 26.3",
+  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+fabric-1.20.1.jar",
+  "project": 1793083,
+  "name": "Point Blank: Loot 2.1.1 - Fabric/Quilt 1.20.1",
   "game": [
-   "1.20.3",
-   "1.20.4",
-   "1.20.5",
-   "1.20.6",
+   "1.20.1"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
+ },
+ {
+  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+fabric-1.21.1.jar",
+  "project": 1793083,
+  "name": "Point Blank: Loot 2.1.1 - Fabric/Quilt 1.21.1",
+  "game": [
    "1.21",
-   "1.21.1",
-   "1.21.2",
-   "1.21.3",
-   "1.21.4",
-   "1.21.5",
-   "1.21.6",
-   "1.21.7",
-   "1.21.8",
-   "1.21.9",
-   "1.21.10",
-   "1.21.11",
-   "26.1",
-   "26.1.1",
-   "26.1.2",
-   "26.2",
-   "26.3"
+   "1.21.1"
   ],
-  "changelog": "First release."
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
  },
  {
-  "file": "uploads/graves-vanilla/alexs_graves_vanilla_1.0.0_mod_1.20.3-26.3.jar",
-  "project": 1843492,
-  "name": "Alex's Graves (Vanilla Edition) 1.0.0 - Mod for 1.20.3 to 26.3",
+  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+fabric-1.21.11.jar",
+  "project": 1793083,
+  "name": "Point Blank: Loot 2.1.1 - Fabric/Quilt 1.21.11",
   "game": [
-   "1.20.3",
-   "1.20.4",
-   "1.20.5",
-   "1.20.6",
+   "1.21.11"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
+ },
+ {
+  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+fabric-26.1.2.jar",
+  "project": 1793083,
+  "name": "Point Blank: Loot 2.1.1 - Fabric/Quilt 26.1.2",
+  "game": [
+   "26.1.2"
+  ],
+  "loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
+ },
+ {
+  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+forge-1.20.1.jar",
+  "project": 1793083,
+  "name": "Point Blank: Loot 2.1.1 - Forge 1.20.1",
+  "game": [
+   "1.20.1"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
+ },
+ {
+  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+forge-1.21.1.jar",
+  "project": 1793083,
+  "name": "Point Blank: Loot 2.1.1 - Forge 1.21.1",
+  "game": [
    "1.21",
-   "1.21.1",
-   "1.21.2",
-   "1.21.3",
-   "1.21.4",
-   "1.21.5",
-   "1.21.6",
-   "1.21.7",
-   "1.21.8",
-   "1.21.9",
-   "1.21.10",
-   "1.21.11",
-   "26.1",
-   "26.1.1",
-   "26.1.2",
-   "26.2",
-   "26.3"
+   "1.21.1"
   ],
   "loaders": [
-   "fabric",
-   "forge",
-   "neoforge",
-   "quilt"
+   "forge"
   ],
-  "changelog": "First release."
+  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
  },
  {
-  "file": "uploads/graves-vanilla/alexs_graves_vanilla_1.0.0_datapack_1.19.4-1.20.2.zip",
-  "project": 1843491,
-  "name": "Alex's Graves (Vanilla Edition) 1.0.0 - Data pack for 1.19.4 to 1.20.2",
+  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+neoforge-1.21.1.jar",
+  "project": 1793083,
+  "name": "Point Blank: Loot 2.1.1 - NeoForge 1.21.1",
   "game": [
-   "1.19.4",
-   "1.20",
-   "1.20.1",
-   "1.20.2"
-  ],
-  "changelog": "First release."
- },
- {
-  "file": "uploads/graves-vanilla/alexs_graves_vanilla_1.0.0_mod_1.19.4-1.20.2.jar",
-  "project": 1843492,
-  "name": "Alex's Graves (Vanilla Edition) 1.0.0 - Mod for 1.19.4 to 1.20.2",
-  "game": [
-   "1.19.4",
-   "1.20",
-   "1.20.1",
-   "1.20.2"
+   "1.21",
+   "1.21.1"
   ],
   "loaders": [
-   "fabric",
-   "forge",
-   "neoforge",
-   "quilt"
+   "neoforge"
   ],
-  "changelog": "First release."
+  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
  },
  {
-  "file": "uploads/graves-vanilla/alexs_graves_vanilla_1.0.0_datapack_1.17-1.19.3.zip",
-  "project": 1843491,
-  "name": "Alex's Graves (Vanilla Edition) 1.0.0 - Data pack for 1.17 to 1.19.3",
+  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+neoforge-1.21.11.jar",
+  "project": 1793083,
+  "name": "Point Blank: Loot 2.1.1 - NeoForge 1.21.11",
   "game": [
-   "1.17",
-   "1.17.1",
-   "1.18",
-   "1.18.1",
-   "1.18.2",
-   "1.19",
-   "1.19.1",
-   "1.19.2",
-   "1.19.3"
-  ],
-  "changelog": "First release."
- },
- {
-  "file": "uploads/graves-vanilla/alexs_graves_vanilla_1.0.0_mod_1.17-1.19.3.jar",
-  "project": 1843492,
-  "name": "Alex's Graves (Vanilla Edition) 1.0.0 - Mod for 1.17 to 1.19.3",
-  "game": [
-   "1.17",
-   "1.17.1",
-   "1.18",
-   "1.18.1",
-   "1.18.2",
-   "1.19",
-   "1.19.1",
-   "1.19.2",
-   "1.19.3"
+   "1.21.11"
   ],
   "loaders": [
-   "fabric",
-   "forge",
-   "neoforge",
-   "quilt"
+   "neoforge"
   ],
-  "changelog": "First release."
+  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
  },
  {
-  "file": "uploads/graves-vanilla/alexs_graves_vanilla_1.0.0_datapack_1.14-1.16.5.zip",
-  "project": 1843491,
-  "name": "Alex's Graves (Vanilla Edition) 1.0.0 - Data pack for 1.14 to 1.16.5",
+  "file": "uploads/point-blank-loot/point-blank-loot-2.1.1+neoforge-26.1.2.jar",
+  "project": 1793083,
+  "name": "Point Blank: Loot 2.1.1 - NeoForge 26.1.2",
   "game": [
-   "1.14",
-   "1.14.1",
-   "1.14.2",
-   "1.14.3",
-   "1.14.4",
-   "1.15",
-   "1.15.1",
-   "1.15.2",
-   "1.16",
-   "1.16.1",
-   "1.16.2",
-   "1.16.3",
-   "1.16.4",
-   "1.16.5"
-  ],
-  "changelog": "First release."
- },
- {
-  "file": "uploads/graves-vanilla/alexs_graves_vanilla_1.0.0_mod_1.14-1.16.5.jar",
-  "project": 1843492,
-  "name": "Alex's Graves (Vanilla Edition) 1.0.0 - Mod for 1.14 to 1.16.5",
-  "game": [
-   "1.14",
-   "1.14.1",
-   "1.14.2",
-   "1.14.3",
-   "1.14.4",
-   "1.15",
-   "1.15.1",
-   "1.15.2",
-   "1.16",
-   "1.16.1",
-   "1.16.2",
-   "1.16.3",
-   "1.16.4",
-   "1.16.5"
+   "26.1.2"
   ],
   "loaders": [
-   "fabric",
-   "forge",
-   "neoforge",
-   "quilt"
+   "neoforge"
   ],
-  "changelog": "First release."
+  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now."
+ },
+ {
+  "file": "uploads/tacz-loot/tacz-loot-2.1.1+forge-1.20.1.jar",
+  "project": 1820169,
+  "name": "TACZ: Loot 2.1.1 - Forge 1.20.1",
+  "game": [
+   "1.20.1"
+  ],
+  "loaders": [
+   "forge"
+  ],
+  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now.",
+  "requires": [
+   "timeless-and-classics-zero"
+  ]
+ },
+ {
+  "file": "uploads/tacz-loot/tacz-loot-2.1.1+neoforge-1.21.1.jar",
+  "project": 1820169,
+  "name": "TACZ: Loot 2.1.1 - NeoForge 1.21.1",
+  "game": [
+   "1.21.1"
+  ],
+  "loaders": [
+   "neoforge"
+  ],
+  "changelog": "**Bug fix:** fixed a crash when opening chests from some modded structures, for example When Dungeons Arise (loot tables with the same word twice in their name, like chests/bathhouse/bathhouse_barrels). If you added When Dungeons Arise to excludedStructures as a workaround, you can remove it now.",
+  "requires": [
+   "timeless-and-classics-zero"
+  ]
  }
 ]
