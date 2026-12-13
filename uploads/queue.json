@@ -34,7 +34,8 @@
    "1.20",
    "1.20.1"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-trident/craftable_trident_cheap_1.0.0_datapack_1.13-1.20.1.zip@1872398"
  },
  {
   "file": "uploads/alexs-craftable-trident/craftable_trident_cheap_1.0.0_mod_1.14-1.20.1.jar",
@@ -74,7 +75,8 @@
    "neoforge",
    "quilt"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-trident/craftable_trident_cheap_1.0.0_mod_1.14-1.20.1.jar@1872399"
  },
  {
   "file": "uploads/alexs-craftable-trident/craftable_trident_cheap_1.0.0_datapack_1.20.2-26.3.zip",
@@ -104,7 +106,8 @@
    "26.2",
    "26.3"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-trident/craftable_trident_cheap_1.0.0_datapack_1.20.2-26.3.zip@1872398"
  },
  {
   "file": "uploads/alexs-craftable-trident/craftable_trident_cheap_1.0.0_mod_1.20.2-26.3.jar",
@@ -140,7 +143,8 @@
    "neoforge",
    "quilt"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-trident/craftable_trident_cheap_1.0.0_mod_1.20.2-26.3.jar@1872399"
  },
  {
   "file": "uploads/alexs-craftable-trident/craftable_trident_expensive_1.0.0_datapack_1.13-1.20.1.zip",
@@ -177,7 +181,8 @@
    "1.20",
    "1.20.1"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-trident/craftable_trident_expensive_1.0.0_datapack_1.13-1.20.1.zip@1872398"
  },
  {
   "file": "uploads/alexs-craftable-trident/craftable_trident_expensive_1.0.0_mod_1.14-1.20.1.jar",
@@ -217,7 +222,8 @@
    "neoforge",
    "quilt"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-trident/craftable_trident_expensive_1.0.0_mod_1.14-1.20.1.jar@1872399"
  },
  {
   "file": "uploads/alexs-craftable-trident/craftable_trident_expensive_1.0.0_datapack_1.20.2-26.3.zip",
@@ -247,7 +253,8 @@
    "26.2",
    "26.3"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-trident/craftable_trident_expensive_1.0.0_datapack_1.20.2-26.3.zip@1872398"
  },
  {
   "file": "uploads/alexs-craftable-trident/craftable_trident_expensive_1.0.0_mod_1.20.2-26.3.jar",
@@ -283,7 +290,8 @@
    "neoforge",
    "quilt"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-trident/craftable_trident_expensive_1.0.0_mod_1.20.2-26.3.jar@1872399"
  },
  {
   "file": "uploads/alexs-craftable-trident/craftable_trident_normal_1.0.0_datapack_1.13-1.20.1.zip",
@@ -320,7 +328,8 @@
    "1.20",
    "1.20.1"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-trident/craftable_trident_normal_1.0.0_datapack_1.13-1.20.1.zip@1872398"
  },
  {
   "file": "uploads/alexs-craftable-trident/craftable_trident_normal_1.0.0_mod_1.14-1.20.1.jar",
@@ -360,7 +369,8 @@
    "neoforge",
    "quilt"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-trident/craftable_trident_normal_1.0.0_mod_1.14-1.20.1.jar@1872399"
  },
  {
   "file": "uploads/alexs-craftable-trident/craftable_trident_normal_1.0.0_datapack_1.20.2-26.3.zip",
@@ -390,7 +400,8 @@
    "26.2",
    "26.3"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-trident/craftable_trident_normal_1.0.0_datapack_1.20.2-26.3.zip@1872398"
  },
  {
   "file": "uploads/alexs-craftable-trident/craftable_trident_normal_1.0.0_mod_1.20.2-26.3.jar",
@@ -426,7 +437,8 @@
    "neoforge",
    "quilt"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-trident/craftable_trident_normal_1.0.0_mod_1.20.2-26.3.jar@1872399"
  },
  {
   "file": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_cheap_1.0.0_datapack_1.13-1.20.1.zip",
@@ -463,7 +475,8 @@
    "1.20",
    "1.20.1"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_cheap_1.0.0_datapack_1.13-1.20.1.zip@1872406"
  },
  {
   "file": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_cheap_1.0.0_mod_1.14-1.20.1.jar",
@@ -503,7 +516,8 @@
    "neoforge",
    "quilt"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_cheap_1.0.0_mod_1.14-1.20.1.jar@1872408"
  },
  {
   "file": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_cheap_1.0.0_datapack_1.20.2-26.3.zip",
@@ -533,7 +547,8 @@
    "26.2",
    "26.3"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_cheap_1.0.0_datapack_1.20.2-26.3.zip@1872406"
  },
  {
   "file": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_cheap_1.0.0_mod_1.20.2-26.3.jar",
@@ -569,7 +584,8 @@
    "neoforge",
    "quilt"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_cheap_1.0.0_mod_1.20.2-26.3.jar@1872408"
  },
  {
   "file": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_expensive_1.0.0_datapack_1.13-1.20.1.zip",
@@ -606,7 +622,8 @@
    "1.20",
    "1.20.1"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_expensive_1.0.0_datapack_1.13-1.20.1.zip@1872406"
  },
  {
   "file": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_expensive_1.0.0_mod_1.14-1.20.1.jar",
@@ -646,7 +663,8 @@
    "neoforge",
    "quilt"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_expensive_1.0.0_mod_1.14-1.20.1.jar@1872408"
  },
  {
   "file": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_expensive_1.0.0_datapack_1.20.2-26.3.zip",
@@ -676,7 +694,8 @@
    "26.2",
    "26.3"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_expensive_1.0.0_datapack_1.20.2-26.3.zip@1872406"
  },
  {
   "file": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_expensive_1.0.0_mod_1.20.2-26.3.jar",
@@ -712,7 +731,8 @@
    "neoforge",
    "quilt"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_expensive_1.0.0_mod_1.20.2-26.3.jar@1872408"
  },
  {
   "file": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_normal_1.0.0_datapack_1.13-1.20.1.zip",
@@ -749,7 +769,8 @@
    "1.20",
    "1.20.1"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_normal_1.0.0_datapack_1.13-1.20.1.zip@1872406"
  },
  {
   "file": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_normal_1.0.0_mod_1.14-1.20.1.jar",
@@ -789,7 +810,8 @@
    "neoforge",
    "quilt"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_normal_1.0.0_mod_1.14-1.20.1.jar@1872408"
  },
  {
   "file": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_normal_1.0.0_datapack_1.20.2-26.3.zip",
@@ -819,7 +841,8 @@
    "26.2",
    "26.3"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_normal_1.0.0_datapack_1.20.2-26.3.zip@1872406"
  },
  {
   "file": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_normal_1.0.0_mod_1.20.2-26.3.jar",
@@ -855,6 +878,7 @@
    "neoforge",
    "quilt"
   ],
-  "changelog": "First release."
+  "changelog": "First release.",
+  "key": "uploads/alexs-craftable-heart-of-the-sea/craftable_heart_of_the_sea_normal_1.0.0_mod_1.20.2-26.3.jar@1872408"
  }
 ]
