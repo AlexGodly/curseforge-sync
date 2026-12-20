@@ -53,7 +53,8 @@
     "datapack": 1820159
   },
   "smooch": {
-    "mod": 1820177
+    "mod": 1820177,
+    "already_on_curseforge": "all"
   },
   "rare-recipes": {
     "mod": 1821737,
