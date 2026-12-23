@@ -1,6 +1,6 @@
 """Upload files queued in uploads/queue.json straight to CurseForge (no Modrinth needed).
 
-Each entry: {"file": "uploads/...", "project": <CurseForge id>, "name": "...", "game": ["1.20.1", ...],
+Each entry: {"file": "uploads/..." (or a name plus "url" to download it from), "project": <CurseForge id>, "name": "...", "game": ["1.20.1", ...],
              "loaders": ["fabric", ...] (mods only), "changelog": "...", "requires": ["slug", ...]}
 Uploaded files are remembered in uploads/done.json.
 """
@@ -9,7 +9,7 @@ import os
 import time
 import urllib.error
 
-from sync import DRY, FABRIC_API, MOD_LOADERS, cf_versions, upload
+from sync import DRY, FABRIC_API, MOD_LOADERS, cf_versions, download, upload
 
 
 def main():
@@ -43,7 +43,11 @@ def main():
         if DRY:
             continue
         try:
-            fid = upload(e["project"], os.path.basename(e["file"]), open(e["file"], "rb").read(), meta)
+            if e.get("url"):
+                data = download(e["url"])
+            else:
+                data = open(e["file"], "rb").read()
+            fid = upload(e["project"], os.path.basename(e["file"]), data, meta)
             done[key] = fid
             json.dump(done, open(done_path, "w"), indent=1)
             time.sleep(2)
