@@ -368,8 +368,8 @@
  },
  {
   "key": "alexs-graves/alexs-graves-1.0.0+fabric-26.4.jar",
-  "file": "alexs-graves-1.0.0+fabric-26.4.jar",
-  "url": "https://raw.githubusercontent.com/AlexGodly/alexs-graves/builds/alexs-graves-1.0.0%2Bfabric-26.4.jar",
+  "file": "alexs-graves-1.0.0+fabric-26.4.1.jar",
+  "url": "https://raw.githubusercontent.com/AlexGodly/alexs-graves/builds/alexs-graves-1.0.0%2Bfabric-26.4.1.jar",
   "project": 1898307,
   "name": "Alex's Graves 1.0.0 for Fabric/Quilt 26.4\u201326.4.1",
   "game": [
@@ -384,8 +384,8 @@
  },
  {
   "key": "alexs-graves/alexs-graves-1.0.0+neoforge-26.4.jar",
-  "file": "alexs-graves-1.0.0+neoforge-26.4.jar",
-  "url": "https://raw.githubusercontent.com/AlexGodly/alexs-graves/builds/alexs-graves-1.0.0%2Bneoforge-26.4.jar",
+  "file": "alexs-graves-1.0.0+neoforge-26.4.1.jar",
+  "url": "https://raw.githubusercontent.com/AlexGodly/alexs-graves/builds/alexs-graves-1.0.0%2Bneoforge-26.4.1.jar",
   "project": 1898307,
   "name": "Alex's Graves 1.0.0 for NeoForge 26.4\u201326.4.1",
   "game": [
@@ -399,8 +399,8 @@
  },
  {
   "key": "alexs-graves/alexs-graves-1.0.0+forge-26.4.jar",
-  "file": "alexs-graves-1.0.0+forge-26.4.jar",
-  "url": "https://raw.githubusercontent.com/AlexGodly/alexs-graves/builds/alexs-graves-1.0.0%2Bforge-26.4.jar",
+  "file": "alexs-graves-1.0.0+forge-26.4.1.jar",
+  "url": "https://raw.githubusercontent.com/AlexGodly/alexs-graves/builds/alexs-graves-1.0.0%2Bforge-26.4.1.jar",
   "project": 1898307,
   "name": "Alex's Graves 1.0.0 for Forge 26.4\u201326.4.1",
   "game": [
